@@ -1,0 +1,7 @@
+{
+  "name": "ژیان — اکوسیستم زندگی هوشمند (Jiyan)",
+  "description": "اکوسیستم جامع و پیشرفته مدیریت جنبه‌های زندگی شامل امور مالی، خواب، ورزش، مدیا، عادات، کتابخانه، کمد، پومودورو، ژورنال، فلش‌کارت و دستیار هوش مصنوعی نوا (Nova)",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
